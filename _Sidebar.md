@@ -1,3 +1,2 @@
-[[Home | Home]]
-<br>
-[[Installation | Installation]]
+# [[Home | Home]]
+# [[Installation | Installation]]
