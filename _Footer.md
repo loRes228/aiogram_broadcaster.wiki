@@ -1,2 +1,2 @@
 # Contacts:
-[**Telegram**](lores1337.t.me)
+# [Telegram](lores1337.t.me)
