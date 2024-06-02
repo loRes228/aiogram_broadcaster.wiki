@@ -10,7 +10,7 @@
 
 **aiogram-broadcaster** is lightweight [aiogram-based](https://aiogram.dev) library for broadcasting Telegram messages.
 
-# Features
+## Features
 
 * ### Event system
 * ### Placeholders (variables in texts)
