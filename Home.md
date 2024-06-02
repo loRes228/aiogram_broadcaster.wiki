@@ -8,7 +8,7 @@
 [![PyPI - Python Version](https://img.shields.io/badge/python-3.8%2B-blue?style=plastic&logo=python)](https://www.python.org/downloads/)
 [![Static Badge](https://img.shields.io/badge/aiogram-3.7%2B-blue?style=plastic&logoColor=blue&link=https%3A%2F%2Fwww.python.org%2Fdownloads%2F&logo=pypi)](https://aiogram.dev)
 
-### **aiogram-broadcaster** is lightweight aiogram-based library for broadcasting Telegram messages.
+**aiogram-broadcaster** is lightweight [aiogram-based](https://aiogram.dev) library for broadcasting Telegram messages.
 
 # Features
 
