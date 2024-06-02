@@ -1,4 +1,4 @@
-# aiogram-broadcaster
+## aiogram-broadcaster
 
 [![GitHub License](https://img.shields.io/github/license/loRes228/aiogram_broadcaster?style=plastic&logo=github&link=https%3A%2F%2Fgithub.com%2FloRes228%2Faiogram_broadcaster%3Ftab%3DMIT-1-ov-file)](https://github.com/loRes228/aiogram_broadcaster?tab=MIT-1-ov-file#MIT-1-ov-file)
 [![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/loRes228/aiogram_broadcaster/tests.yml?branch=main&style=plastic&logo=github)](https://github.com/loRes228/aiogram_broadcaster/actions)
@@ -10,7 +10,7 @@
 
 **aiogram-broadcaster** is lightweight [aiogram-based](https://aiogram.dev) library for broadcasting Telegram messages.
 
-# Features
+## Features
 
 * ### Event system
 * ### Placeholders (variables in texts)
