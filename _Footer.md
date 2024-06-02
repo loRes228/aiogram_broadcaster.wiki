@@ -1,1 +1,1 @@
-# [Telegram](lores1337.t.me)
+# [Telegram](https://t.me/lores1337/)
