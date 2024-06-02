@@ -1,2 +1,3 @@
-###  **[[Home | Home]]**
-###  **[[Installation | Installation]]**
+# Navigation
+### **[[Home | Home]]**
+### **[[Installation | Installation]]**
