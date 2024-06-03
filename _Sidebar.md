@@ -2,8 +2,8 @@
 
 * ### [[Home | Home]]
 * ### [[Installation | Installation]]
-* ### [[Changelog | Changelog]]
 * ### [[Contributing | Contributing]]
+* ### [[Changelog | Changelog]]
 * ### [[Migration | Migration]]
 * ### Core
     * ### [[Broadcaster | Core-broadcaster]]
