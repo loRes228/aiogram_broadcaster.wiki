@@ -1,4 +1,4 @@
-# You`re welcome to contribute to aiogram!
+# You`re welcome to contribute to aiogram-broadcaster!
 
 **aiogram-broadcaster** is an open-source project, and anyone can contribute to it in any possible way.
 
@@ -70,6 +70,6 @@ Adding stars makes it easier for other people to find this project and understan
 
 # Guides
 
-You can write guides how to develop Bots on top of aiogram and publish it into YouTube, Medium, GitHub Books, any Courses platform or any other platform that you know.
+You can write guides how to develop Bots on top of aiogram-broadcaster and publish it into YouTube, Medium, GitHub Books, any Courses platform or any other platform that you know.
 
 This will help more people learn about the framework and learn how to use it.
