@@ -17,7 +17,7 @@ Also in due to this project is written in Python, you will need Python to be ins
 After activating the environment install aiogram-broadcaster from sources and their dependencies.
 
 ```commandline
-pip install --editable .[dev,test,docs,fast,redis,mongo,proxy,i18n]
+pip install --editable .[dev,test,redis,mongo,sqlalchemy]
 ```
 
 It will install `aiogram-broadcaster` in editable mode into your virtual environment and all dependencies.
