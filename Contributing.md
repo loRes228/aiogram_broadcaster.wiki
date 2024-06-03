@@ -52,7 +52,6 @@ Describe your changes in one or more sentences so that bot developers know what'
 
 * `feature` - when you are implementing new feature
 * `bugfix` - when you fix a bug
-* `doc` - when you improve the docs
 * `removal` - when you remove something from the framework
 * `misc` - when changed something inside the Core or project configuration
 
