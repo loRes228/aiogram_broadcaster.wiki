@@ -1,7 +1,7 @@
 # Navigation
 
-* #### [[Home | Home]]
-* #### [[Installation | Installation]]
-* #### [[Changelog | Changelog]]
-* #### [[Contributing | Contributing]]
-* #### [[Migration | Migration]]
+* ### [[Home | Home]]
+* ### [[Installation | Installation]]
+* ### [[Changelog | Changelog]]
+* ### [[Contributing | Contributing]]
+* ### [[Migration | Migration]]
