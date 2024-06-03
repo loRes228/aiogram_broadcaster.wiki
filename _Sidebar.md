@@ -5,7 +5,7 @@
 * ### [[Contributing | Contributing]]
 * ### [[Changelog | Changelog]]
 * ### [[Migration | Migration]]
-* ### Core
+* ### [[Core | Core]]
     * ### [[Broadcaster | Core-broadcaster]]
     * ### [[Mailer | Core-mailer]]
     * ### [[Contents | Core-contents]]
