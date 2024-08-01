@@ -2,5 +2,5 @@
 * ### [[Mailer | Core-mailer]]
 * ### [[Contents | Core-contents]]
 * ### [[Storages | Core-storages]]
-* ### [[Placeholder | Core-placeholders]]
-* ### [[Event | Core-events]]
+* ### [[Placeholders | Core-placeholders]]
+* ### [[Events | Core-events]]
