@@ -5,4 +5,4 @@
 * ### [[Events | Core-events]]
 * ### [[Storages | Core-storages]]
 * ### [[Contents | Core-contents]]
-* ### [[Adapters | Core-contents-adapters]]
+  * ### [[Adapters | Core-contents-adapters]]
