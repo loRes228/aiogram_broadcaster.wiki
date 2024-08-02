@@ -1,6 +1,7 @@
 * ### [[Broadcaster | Core-broadcaster]]
 * ### [[Mailer | Core-mailer]]
-* ### [[Contents | Core-contents]]
 * ### [[Storages | Core-storages]]
+* ### [[Contents | Core-contents]]
+* ### [[Intervals | Core-intervals]]
 * ### [[Placeholders | Core-placeholders]]
 * ### [[Events | Core-events]]
